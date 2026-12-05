@@ -1,0 +1,67 @@
+
+
+<div id="bar">
+  <div id="mark">RAD<b>IUM</b></div>
+  <div class="nav" id="back" title="Back">‹</div>
+  <div class="nav" id="fwd" title="Forward">›</div>
+  <div class="nav" title="Reload">↻</div>
+  <input id="url" placeholder="Paste a URL or search…" spellcheck="false">
+  <button id="go">Go</button>
+  <div class="nav" id="pop" title="Open in new tab">↗</div>
+  <div class="nav" id="cloak" title="Cloak this tab">◎</div>
+</div>
+
+<div id="home">
+  <h1>Radium</h1>
+  <p>Filter-resistant browsing + RadiumJS V2. Press <b>Ctrl+Shift+E</b> to summon the executor.</p>
+  <form id="sform">
+    <input id="q" placeholder="Search or enter address…" spellcheck="false" autocomplete="off">
+    <button id="sgo">Search</button>
+  </form>
+  <div class="chips">
+    <div class="chip" data-u="https://wayou.github.io/t-rex-runner/">T-Rex Runner</div>
+    <div class="chip" data-u="https://github.com">GitHub</div>
+    <div class="chip" data-u="https://amazon.com">Amazon</div>
+    <div class="chip" data-u="https://classroom.google.com">Classroom</div>
+    <div class="chip" data-u="https://discord.com/app">Discord</div>
+  </div>
+</div>
+
+<div id="stage"></div>
+
+<button id="launch" title="RadiumJS V2 (Ctrl+Shift+E)">λ</button>
+
+<div id="radium" role="dialog" aria-label="RadiumJS V2 executor">
+  <div id="rhead">
+    <div id="rdot"></div>
+    <div id="rtitle">RADIUM<span>JS</span> <em>V2</em></div>
+    <div class="sp"></div>
+    <button class="rb" id="rmin" title="Collapse">–</button>
+    <button class="rb" id="rclose" title="Close">✕</button>
+  </div>
+  <div id="rtabs">
+    <button class="rtab on" data-tab="js">Console</button>
+    <button class="rtab" data-tab="bm">Bookmarklet</button>
+  </div>
+  <div id="rbody">
+    <textarea id="code" spellcheck="false" placeholder="Runner.instance_.setSpeed(300)"></textarea>
+    <div id="rrow">
+      <button id="run">EXECUTE</button>
+      <button class="ghost" id="rclr">Clear</button>
+      <div id="stat">idle</div>
+    </div>
+    <pre id="out"><span class="empty">Output appears here. Target: the page in the viewport.</span></pre>
+  </div>
+  <div id="presets">
+    <div class="pchip" data-c="Runner.instance_.setSpeed(300)">T-Rex speed</div>
+    <div class="pchip" data-c="Runner.instance_.gameOver = () =&gt; {}">T-Rex godmode</div>
+    <div class="pchip" data-c="Runner.instance_.tRex.setJumpVelocity(22)">High jump</div>
+    <div class="pchip" data-c="document.body.contentEditable='true'">Edit page</div>
+    <div class="pchip" data-c="alert(location.href)">Show URL</div>
+  </div>
+</div>
+<div id="sug" role="listbox" aria-label="Suggestions"></div>
+
+
+
+
